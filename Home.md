@@ -1,2 +1,3 @@
 サーバー上のjson
-/.data/score.json
+
+`/.data/score.json`
